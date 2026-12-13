@@ -7,8 +7,8 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: red portal
-  m_Shader: {fileID: 4800000, guid: 5525a5ab5dffcd04faf1b0406ec6abe1, type: 3}
+  m_Name: Red Portal
+  m_Shader: {fileID: 4800000, guid: 530997305e5d72a4984c4be15ddb2ea9, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
