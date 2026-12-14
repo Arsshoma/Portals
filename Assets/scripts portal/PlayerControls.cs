@@ -12,6 +12,11 @@ public class PlayerControls : MonoBehaviour
     private CharacterController controller;
     private Transform playerCamera;
 
+    private void Awake()
+    {
+        Cursor.visible = false;
+        Cursor.lockState = CursorLockMode.Locked;
+    }
     private void Start()
     {
         controller = GetComponent<CharacterController>();
