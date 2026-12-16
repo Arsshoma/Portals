@@ -62,6 +62,7 @@
     <Compile Include="Assets\scripts level\SpawnPoint.cs" />
     <Compile Include="Assets\scripts level\PlateScript.cs" />
     <Compile Include="Assets\scripts portal\PortalGun.cs" />
+    <Compile Include="Assets\scripts level\EndLevel.cs" />
     <Compile Include="Assets\scripts portal\PlayerControls.cs" />
     <Compile Include="Assets\scripts portal\Portal.cs" />
     <Compile Include="Assets\scripts portal\Teleporter.cs" />
