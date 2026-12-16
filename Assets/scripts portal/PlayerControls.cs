@@ -2,10 +2,10 @@
 
 public class PlayerControls : MonoBehaviour
 {
-    public float speed = 6.0f;
-    public float jumpSpeed = 8.0f;
-    public float rotateSpeed = 0.8f;
-    public float gravity = 20.0f;
+    public float speed = 10.0f;
+    public float jumpSpeed = 10.0f;
+    public float rotateSpeed = 1.2f;
+    public float gravity = 12.0f;
 
     private Vector3 moveDirection = Vector3.zero;
 
@@ -45,4 +45,13 @@ public class PlayerControls : MonoBehaviour
         moveDirection.y -= gravity * Time.deltaTime;
         controller.Move(moveDirection * Time.deltaTime);
     }
+    public void TeleportTo(Vector3 targetPosition, Quaternion targetRotation)
+    {
+        controller.enabled = false;
+        transform.position = targetPosition;
+        transform.rotation = targetRotation;
+        moveDirection = Vector3.zero; // Сбрасываем накопленную скорость падения!
+        controller.enabled = true;
+    }
+
 }
