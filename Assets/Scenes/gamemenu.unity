@@ -301,7 +301,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 62863135}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 63bcd9e4bf91cdc4e90442903e4cbb16, type: 3}
+  m_Script: {fileID: 11500000, guid: c811e44327683d14690e5163e365e15b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &249030839
@@ -339,8 +339,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -24.1573, y: -25.2437}
-  m_SizeDelta: {x: 116.9254, y: 33.7641}
+  m_AnchoredPosition: {x: -17.6126, y: -25.2437}
+  m_SizeDelta: {x: 130.0149, y: 33.7641}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &249030841
 MonoBehaviour:
@@ -386,9 +386,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: MenuManager, Assembly-CSharp
-        m_MethodName: ToGame
+      - m_Target: {fileID: 62863139}
+        m_TargetAssemblyTypeName: Menu, Assembly-CSharp
+        m_MethodName: Exitgame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -811,8 +811,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -3.2199, y: 85}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -3.2199, y: 87.69487}
+  m_SizeDelta: {x: 160, y: 35.3897}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1281792676
 MonoBehaviour:
@@ -858,9 +858,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: MenuManager, Assembly-CSharp
-        m_MethodName: ToGame
+      - m_Target: {fileID: 62863139}
+        m_TargetAssemblyTypeName: Menu, Assembly-CSharp
+        m_MethodName: PlayGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -943,8 +943,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -3.2199, y: 45}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -3.2199, y: 40.765167}
+  m_SizeDelta: {x: 160, y: 38.4696}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1353346372
 MonoBehaviour:
