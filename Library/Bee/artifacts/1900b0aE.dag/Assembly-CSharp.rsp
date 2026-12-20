@@ -373,6 +373,7 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 "Assets/scripts level/EndLevel.cs"
+"Assets/scripts level/MainMenu.cs"
 "Assets/scripts level/PlateScript.cs"
 "Assets/scripts level/SpawnPoint.cs"
 "Assets/scripts portal/PlayerControls.cs"
