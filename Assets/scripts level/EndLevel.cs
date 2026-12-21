@@ -1,9 +1,13 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class LevelFinish : MonoBehaviour
 {
     [Header("Текст, который появится на экране")]
     public string winMessage = "Уровень завершён!";
+
+    [Header("Название сцены меню")]
+    public string menuSceneName = "gamemenu";
 
     private bool isFinished = false;
 
@@ -33,22 +37,35 @@ public class LevelFinish : MonoBehaviour
         }
     }
 
-    // Встроенная отрисовка надписи прямо поверх экрана (не требует настройки UI Canvas)
     private void OnGUI()
     {
         if (isFinished)
         {
-            // Настраиваем стиль текста (крупный белый шрифт по центру)
-            GUIStyle style = new GUIStyle(GUI.skin.label);
-            style.fontSize = 48;
-            style.fontStyle = FontStyle.Bold;
-            style.alignment = TextAnchor.MiddleCenter;
-            style.normal.textColor = Color.white;
+            GUIStyle titleStyle = new GUIStyle(GUI.skin.label);
+            titleStyle.fontSize = 44;
+            titleStyle.fontStyle = FontStyle.Bold;
+            titleStyle.alignment = TextAnchor.MiddleCenter;
+            titleStyle.normal.textColor = Color.white;
 
-            // Рисуем тёмную подложку и текст по центру экрана
-            GUI.Box(new Rect(Screen.width / 2 - 250, Screen.height / 2 - 60, 500, 120), "");
-            GUI.Label(new Rect(Screen.width / 2 - 250, Screen.height / 2 - 60, 500, 120), winMessage, style);
+            GUIStyle buttonStyle = new GUIStyle(GUI.skin.button);
+            buttonStyle.fontSize = 26;
+            buttonStyle.fontStyle = FontStyle.Bold;
+
+            float boxWidth = 500;
+            float boxHeight = 200;
+            float boxX = Screen.width / 2 - boxWidth / 2;
+            float boxY = Screen.height / 2 - boxHeight / 2;
+
+            GUI.Box(new Rect(boxX, boxY, boxWidth, boxHeight), "");
+            GUI.Label(new Rect(boxX, boxY + 20, boxWidth, 80), winMessage, titleStyle);
+
+            if (GUI.Button(new Rect(boxX + 125, boxY + 115, 250, 55), "Выйти в меню", buttonStyle))
+            {
+                Time.timeScale = 1f;
+                SceneManager.LoadScene(menuSceneName);
+            }
         }
     }
 }
+
 

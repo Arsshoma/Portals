@@ -4261,7 +4261,7 @@ GameObject:
   - component: {fileID: 141899299}
   - component: {fileID: 141899298}
   - component: {fileID: 141899297}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Cube (35)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29529,7 +29529,7 @@ GameObject:
   - component: {fileID: 902555711}
   - component: {fileID: 902555710}
   - component: {fileID: 902555709}
-  m_Layer: 10
+  m_Layer: 0
   m_Name: Stairs (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
